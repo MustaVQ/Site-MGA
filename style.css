@@ -1,0 +1,313 @@
+/* ===== Couleurs et réglages : modifier ici pour changer tout le site ===== */
+/* Palette reprise du logo MGA : jaune, bleu électrique, bleu nuit, argent */
+:root {
+  --couleur-principale: #f5cf14;   /* jaune du logo (boutons, accents) */
+  --couleur-sur-principale: #050b1f; /* texte posé sur le jaune */
+  --couleur-bleu: #1a66ff;         /* bleu électrique (lueurs, survols) */
+  --couleur-lien: #0b4fd9;         /* bleu plus foncé, lisible sur fond clair */
+  --couleur-sombre: #050b1f;       /* bleu nuit presque noir */
+  --couleur-sombre-2: #0b1d4a;     /* bleu nuit plus clair (dégradés) */
+  --couleur-argent: #c9ced6;       /* gris argenté des lettres */
+  --couleur-fond-alt: #eef1f7;
+  --couleur-texte: #1f2533;
+  --largeur-max: 1100px;
+  --rayon: 10px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+/* Évite que l'en-tête fixe cache le titre de la section visée par le menu */
+section { scroll-margin-top: 70px; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--couleur-texte);
+  line-height: 1.6;
+}
+
+a { color: var(--couleur-lien); }
+
+img { max-width: 100%; display: block; }
+
+.container {
+  width: 90%;
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+}
+
+/* ===== En-tête ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--couleur-sombre);
+  border-bottom: 2px solid var(--couleur-bleu);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+}
+.logo {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.logo span { color: var(--couleur-principale); }
+.nav { display: flex; gap: 1.5rem; }
+.nav a { color: var(--couleur-argent); text-decoration: none; }
+.nav a:hover { color: var(--couleur-principale); }
+
+/* Bouton menu (3 barres), caché sur ordinateur */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  background: var(--couleur-principale);
+  border-radius: 2px;
+  transition: transform 0.2s, opacity 0.2s;
+}
+/* Menu ouvert : les 3 barres forment une croix */
+.menu-ouvert .menu-toggle span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.menu-ouvert .menu-toggle span:nth-child(2) { opacity: 0; }
+.menu-ouvert .menu-toggle span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* ===== Boutons ===== */
+.btn {
+  display: inline-block;
+  background: var(--couleur-principale);
+  color: var(--couleur-sur-principale);
+  padding: 0.8rem 1.5rem;
+  border-radius: var(--rayon);
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid var(--couleur-principale);
+}
+.btn:hover { filter: brightness(1.1); }
+.btn-outline { background: transparent; color: #fff; border-color: var(--couleur-bleu); }
+.btn-outline:hover { background: var(--couleur-bleu); }
+.btn-small { padding: 0.4rem 1rem; }
+
+/* ===== Accueil ===== */
+.hero {
+  /* Pour une photo de fond : remplacer par
+     background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url("images/hero.jpg") center/cover; */
+  background:
+    radial-gradient(ellipse at 50% 120%, rgba(26, 102, 255, 0.45), transparent 60%),
+    linear-gradient(160deg, var(--couleur-sombre-2), var(--couleur-sombre));
+  color: #fff;
+  padding: 7rem 0;
+  text-align: center;
+}
+.hero h1 { font-size: clamp(1.8rem, 5vw, 3rem); margin-bottom: 1rem; }
+.hero p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; }
+.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* ===== Sections ===== */
+.section { padding: 4.5rem 0; }
+.section-alt { background: var(--couleur-fond-alt); }
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--couleur-sombre);
+}
+/* Petite barre jaune sous les titres, comme les bandes du logo */
+.section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 0.5rem;
+  background: var(--couleur-principale);
+}
+.section p + p { margin-top: 1rem; }
+
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* ===== Photos ===== */
+.photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--rayon);
+}
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ddd;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* ===== Cartes prestations ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: #fff;
+  border-radius: var(--rayon);
+  padding: 1rem;
+  border-top: 3px solid var(--couleur-bleu);
+  box-shadow: 0 2px 10px rgba(5, 11, 31, 0.08);
+}
+.card h3 { margin: 1rem 0 0.4rem; color: var(--couleur-sombre); }
+.card p { font-size: 0.95rem; }
+
+/* Prestations avec prix */
+.prestation { display: flex; flex-direction: column; padding: 1.5rem; }
+.prestation h3 { margin-top: 0; }
+.prestation .prix {
+  margin-top: auto;
+  padding-top: 1rem;
+  color: var(--couleur-texte);
+}
+.prestation .prix strong {
+  display: block;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  color: var(--couleur-sombre);
+}
+.mention-prix { margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8; }
+
+/* ===== Avis Google ===== */
+.note-google { margin-bottom: 1.5rem; }
+.avis { display: flex; flex-direction: column; gap: 0.6rem; }
+.avis p + p { margin-top: 0; }
+.etoiles { color: var(--couleur-principale); font-size: 1.2rem; letter-spacing: 2px; }
+.avis .auteur { margin-top: auto; font-weight: 600; color: var(--couleur-sombre); }
+.avis-actions { margin-top: 2rem; text-align: center; }
+
+/* ===== Carrousel photos ===== */
+.carrousel {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.carrousel-piste {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;            /* cache la barre de défilement */
+  border-radius: var(--rayon);
+}
+.carrousel-piste::-webkit-scrollbar { display: none; }
+.diapo {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  background: var(--couleur-sombre);
+}
+.diapo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;              /* photo entière, sans rognage */
+}
+.diapo figcaption {
+  padding: 0.8rem 1rem;
+  color: #fff;
+  font-size: 0.95rem;
+  text-align: center;
+  border-top: 3px solid var(--couleur-principale);
+}
+.carrousel-btn {
+  position: absolute;
+  top: calc(50% - 2.3rem);          /* centré sur la photo (hors légende et points) */
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--couleur-principale);
+  color: var(--couleur-sur-principale);
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.carrousel-prec { left: 10px; }
+.carrousel-suiv { right: 10px; }
+.carrousel-points {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.carrousel-points button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--couleur-argent);
+  cursor: pointer;
+}
+.carrousel-points button.actif { background: var(--couleur-bleu); }
+
+/* ===== Contact ===== */
+.infos { list-style: none; display: grid; gap: 1.2rem; }
+.map {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  border-radius: var(--rayon);
+}
+
+/* ===== Pied de page ===== */
+.footer {
+  background: var(--couleur-sombre);
+  border-top: 2px solid var(--couleur-bleu);
+  color: var(--couleur-argent);
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+.footer a { color: var(--couleur-argent); }
+
+/* ===== Mobile ===== */
+@media (max-width: 760px) {
+  .menu-toggle { display: flex; margin-left: -10px; }
+  .header-inner { justify-content: flex-start; gap: 0.5rem; }
+  .logo { margin-right: auto; }
+  /* Le menu se déroule sous l'en-tête */
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--couleur-sombre);
+    border-bottom: 2px solid var(--couleur-bleu);
+  }
+  .menu-ouvert .nav { display: flex; }
+  .nav a {
+    padding: 1rem 5%;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .two-cols { grid-template-columns: 1fr; }
+  .hero { padding: 5rem 0; }
+}

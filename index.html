@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MGA Auto – Garage automobile à Laigneville</title>
+  <meta name="description" content="MGA Auto, garage automobile à Laigneville : entretien, réparation, diagnostic. Contactez-nous au 06 67 36 23 73.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== EN-TÊTE / MENU ========== -->
+  <header class="header">
+    <div class="container header-inner">
+      <!-- Bouton menu : visible uniquement sur mobile -->
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#accueil" class="logo">MGA <span>Auto</span></a>
+      <nav class="nav" id="menu">
+        <a href="#presentation">Le garage</a>
+        <a href="#prestations">Prestations</a>
+        <a href="#avis">Avis</a>
+        <a href="#realisations">À l'atelier</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+33667362373" class="btn btn-small">Appeler</a>
+    </div>
+  </header>
+
+  <!-- ========== ACCUEIL ========== -->
+  <section id="accueil" class="hero">
+    <div class="container">
+      <h1>Votre garage de confiance à Laigneville</h1>
+      <p>Entretien, réparation et diagnostic toutes marques.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Nous trouver</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRÉSENTATION ========== -->
+  <section id="presentation" class="section">
+    <div class="container two-cols">
+      <div>
+        <h2>Le garage</h2>
+        <p>
+          [Texte de présentation : histoire du garage, depuis quand il existe,
+          l'équipe, ce qui vous distingue (devis clair, réactivité, etc.).]
+        </p>
+        <p>
+          [Deuxième paragraphe optionnel.]
+        </p>
+      </div>
+      <!-- Remplacer par une vraie photo : <img src="images/garage.jpg" alt="Atelier MGA Auto"> -->
+      <div class="photo placeholder">Photo du garage</div>
+    </div>
+  </section>
+
+  <!-- ========== PRESTATIONS ========== -->
+  <!-- Pour ajouter une prestation : copier un bloc <article class="card prestation"> ... </article> -->
+  <section id="prestations" class="section section-alt">
+    <div class="container">
+      <h2>Nos prestations</h2>
+      <div class="cards">
+
+        <article class="card prestation">
+          <h3>Entretien & vidange</h3>
+          <p>Révision constructeur, vidange, filtres, niveaux.</p>
+          <p class="prix">à partir de <strong>180 €</strong></p>
+        </article>
+
+        <article class="card prestation">
+          <h3>Freinage</h3>
+          <p>Plaquettes, disques, liquide de frein.</p>
+          <p class="prix">à partir de <strong>[PRIX] €</strong></p>
+        </article>
+
+        <article class="card prestation">
+          <h3>Diagnostic moteur</h3>
+          <p>Lecture des codes défauts, voyants moteur.</p>
+          <p class="prix">à partir de <strong>[PRIX] €</strong></p>
+        </article>
+
+        <article class="card prestation">
+          <h3>Pneumatiques</h3>
+          <p>Montage, équilibrage, géométrie.</p>
+          <p class="prix">à partir de <strong>[PRIX] €</strong></p>
+        </article>
+
+        <article class="card prestation">
+          <h3>Direction & suspension</h3>
+          <p>Amortisseurs, rotules, biellettes, crémaillère.</p>
+          <p class="prix">à partir de <strong>[PRIX] €</strong></p>
+        </article>
+
+      </div>
+      <p class="mention-prix">Prix TTC indicatifs, pièces et main-d'œuvre comprises, selon le véhicule. Devis gratuit sur demande.</p>
+    </div>
+  </section>
+
+  <!-- ========== AVIS GOOGLE ========== -->
+  <!-- Recopier quelques vrais avis depuis la fiche Google (prénom + initiale du nom).
+       Pour ajouter un avis : copier un bloc <article class="card avis"> ... </article> -->
+  <section id="avis" class="section">
+    <div class="container">
+      <h2>Ils nous font confiance</h2>
+      <p class="note-google"><strong>5,0/5</strong> sur Google · 15 avis</p>
+      <div class="cards">
+
+        <article class="card avis">
+          <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+          <p>« Très bon garage, mécanicien sérieux, professionnel et à l'écoute. Travail soigné, rapide et prix raisonnable. Je recommande sans hésiter. »</p>
+          <p class="auteur">Andreea</p>
+        </article>
+
+        <article class="card avis">
+          <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+          <p>« Je recommande vivement Mon Garage Auto ! Un garage sérieux, professionnel et à l'écoute de ses clients. Un accueil au top, du travail de qualité et surtout quelqu'un qui prend le temps de bien faire les choses. Ça fait plaisir de voir des personnes aussi investies dans leur travail. N'hésitez pas à lui faire confiance, vous ne serez pas déçus ! Bonne continuation et beaucoup de réussite pour cette belle aventure ! 💪🚙 »</p>
+          <p class="auteur">Quentin B.</p>
+        </article>
+
+        <article class="card avis">
+          <p class="etoiles" aria-label="5 étoiles sur 5">★★★★★</p>
+          <p>« Nouveau garage, j'ai voulu essayer et franchement au top, mécanicien très pro avec de bons conseils et du travail de qualité. Je reviendrai. »</p>
+          <p class="auteur">Valentin B.</p>
+        </article>
+
+      </div>
+      <div class="avis-actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=MGA+Mon+Garage+Auto+Laigneville" class="btn" target="_blank" rel="noopener">Voir tous les avis sur Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PHOTOS (carrousel) ========== -->
+  <!-- Pour ajouter une photo : copier un bloc <figure class="diapo"> ... </figure>
+       (photo compressée en .jpg, ~200–300 Ko). Les points sous le carrousel se créent tout seuls. -->
+  <section id="realisations" class="section section-alt">
+    <div class="container">
+      <h2>Nos interventions</h2>
+      <div class="carrousel">
+        <div class="carrousel-piste">
+
+          <figure class="diapo">
+            <img src="images/intervention_1.jpg" alt="Anciens amortisseurs et coupelles déposés" loading="lazy">
+            <figcaption>Remplacement des amortisseurs et des coupelles</figcaption>
+          </figure>
+
+          <figure class="diapo">
+            <img src="images/intervention_2.jpg" alt="Ancien alternateur à côté de l'alternateur neuf" loading="lazy">
+            <figcaption>Remplacement d'alternateur : ancien / neuf</figcaption>
+          </figure>
+
+          <figure class="diapo">
+            <img src="images/intervention_3.jpg" alt="Disque et mécanisme d'embrayage usés" loading="lazy">
+            <figcaption>Remplacement du kit d'embrayage</figcaption>
+          </figure>
+
+          <figure class="diapo">
+            <img src="images/intervention_4.jpg" alt="Pièce d'admission neuve à gauche, ancienne encrassée à droite" loading="lazy">
+            <figcaption>Pièce d'admission : neuve / encrassée</figcaption>
+          </figure>
+
+        </div>
+        <button class="carrousel-btn carrousel-prec" type="button" aria-label="Photo précédente">‹</button>
+        <button class="carrousel-btn carrousel-suiv" type="button" aria-label="Photo suivante">›</button>
+        <div class="carrousel-points"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="container two-cols">
+      <div>
+        <h2>Contact</h2>
+        <ul class="infos">
+          <li><strong>Adresse</strong><br>8 rue du 8 Mai 1945<br>60290 Laigneville</li>
+          <li><strong>Téléphone</strong><br><a href="tel:+33667362373">06 67 36 23 73</a></li>
+          <li><strong>E-mail</strong><br><a href="mailto:contact@exemple.fr">contact@exemple.fr</a></li>
+          <li><strong>Instagram</strong><br><a href="https://www.instagram.com/[COMPTE]/" target="_blank" rel="noopener">@[COMPTE]</a></li>
+          <li><strong>Horaires</strong><br>
+            Lundi – vendredi : 9h – 18h30<br>
+            Samedi : 9h – 13h30<br>
+            Dimanche : fermé
+          </li>
+        </ul>
+      </div>
+      <!-- Adresse dans l'URL : espaces remplacés par + -->
+      <iframe
+        class="map"
+        src="https://www.google.com/maps?q=8+Rue+du+8+Mai+1945,+60290+Laigneville&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Plan d'accès MGA Auto"></iframe>
+    </div>
+  </section>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="annee"></span> MGA Auto – <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("annee").textContent = new Date().getFullYear();
+
+    // Menu mobile : ouvrir / fermer avec le bouton, fermer après un clic sur un lien
+    const header = document.querySelector(".header");
+    const menuToggle = document.querySelector(".menu-toggle");
+    function ouvrirMenu(ouvert) {
+      header.classList.toggle("menu-ouvert", ouvert);
+      menuToggle.setAttribute("aria-expanded", ouvert);
+      menuToggle.setAttribute("aria-label", ouvert ? "Fermer le menu" : "Ouvrir le menu");
+    }
+    menuToggle.addEventListener("click", () => ouvrirMenu(!header.classList.contains("menu-ouvert")));
+    document.querySelectorAll(".nav a").forEach((lien) => lien.addEventListener("click", () => ouvrirMenu(false)));
+
+    // Carrousel photos : flèches + points (le glissement au doigt est géré par le CSS)
+    document.querySelectorAll(".carrousel").forEach((carrousel) => {
+      const piste = carrousel.querySelector(".carrousel-piste");
+      const diapos = piste.querySelectorAll(".diapo");
+      const zonePoints = carrousel.querySelector(".carrousel-points");
+
+      const points = [...diapos].map((_, i) => {
+        const point = document.createElement("button");
+        point.type = "button";
+        point.setAttribute("aria-label", "Photo " + (i + 1));
+        point.addEventListener("click", () => allerA(i));
+        zonePoints.appendChild(point);
+        return point;
+      });
+
+      const indexActuel = () => Math.round(piste.scrollLeft / piste.clientWidth);
+      function allerA(i) {
+        const n = (i + diapos.length) % diapos.length; // boucle : après la dernière, retour à la première
+        piste.scrollTo({ left: n * piste.clientWidth, behavior: "smooth" });
+      }
+      function majPoints() {
+        points.forEach((p, i) => p.classList.toggle("actif", i === indexActuel()));
+      }
+
+      carrousel.querySelector(".carrousel-prec").addEventListener("click", () => allerA(indexActuel() - 1));
+      carrousel.querySelector(".carrousel-suiv").addEventListener("click", () => allerA(indexActuel() + 1));
+      piste.addEventListener("scroll", majPoints, { passive: true });
+      majPoints();
+    });
+  </script>
+</body>
+</html>
